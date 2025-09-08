@@ -1,0 +1,16 @@
+{
+  "name": "vanever-case-study",
+  "version": "1.0.0",
+  "main": "src/coupons.ts",
+  "scripts": {
+    "test": "jest",
+    "format": "prettier --write \"src/**/*.ts\" \"tests/**/*.ts\""
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "jest": "^29.7.0",
+    "prettier": "^3.6.2",
+    "ts-jest": "^29.4.1",
+    "typescript": "^5.2.2"
+  }
+}
